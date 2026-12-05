@@ -859,3 +859,35 @@ instead, no source mutation. A documentation append patch first had a wrong
 context line; corrected the anchor before any record helper ran, no data effect.
 No draft-with-primary-results/submitted/accepted/published milestone. Other dirty
 Q2/ReadTrace/PathSynergy work preserved.
+
+### 2026-12-05 — Prospective Q3-A controlled generation recovery
+
+Explicit user request releases this small recovery only. Frozen c18 failures,
+writing thresholds (12/16 + unconditional + duplicate cap), tokenizer and locked
+test remain unchanged. No Q3 LaTeX compilation. Plan a29c56edaf6ac8da04a38cfa662516c07ea47e41cffcc11297537d29ea5c93e2;
+data 894d635d93b1460d072cbff0cb83ed943e0b45652ab6807c150e102c4c83850c;
+fresh development recipe f9d58e4dbd5d3dbf53d99b90cc5a91259ae5845d06e6c5f1cbdec58ecba76d0e.
+Four seed-0 baseline runs: Transformer 3,681,984 parameters and minGRU 3,682,887,
+each SFT-only 2M versus 1M SFT +1M LM replay, shared respective LM80M parent.
+Equal total targets do not equalize input tokens/SFT exposure/FLOPs/time.
+
+256 train rows passed shift/mask/EOS checks; finite encoding repair made 90,905
+operations across LM/SFT representations, ambiguous fragments retained. Cleaned
+V2 payloads equal V1; source-format correction changes provenance metadata only.
+Validation bytes unchanged; no raw test or tokenizer fitting. Four synthetic
+optimizer/exact-resume tests and four retained loss/mask checks passed; Ruff passed.
+Initial synthetic attempt was blocked before updates by missing exact permission
+IDs, then IDs were registered under the new authorization and tests passed.
+Original foundation/training-gate sources unchanged. Private input ZIP 101147222
+bytes SHA7f01708cf256a8f0ee900243f54dede69a24124328c806cc3b537833b24ac5a5
+uploaded to existing authorized Drive; bootstrap must verify all payload hashes
+and parents before updates. Notebook prepared/AST-validated separately from old
+history. New scientific optimizer updates=0 at this prospective record.
+
+Caps: first driver900s, later <=1100s, at most3 drivers, whole session3600s,
+observed balance drop <=6CU, UI rate<=6CU/h and balance>=20; T4/L4 only, no purchase.
+Actual GPU/rate/throughput not measured yet. Native official CLI incompatible with
+Windows/no WSL: reuse connector/browser. Canonical FP64 evaluation and 68 blinded
+fresh development outputs follow actual completion; no invented human labels,
+no automatic primary release. Protocol docs/Q3_A_RECOVERY_PROTOCOL_20261205.vi.md.
+Other dirty Q2/ReadTrace/PathSynergy work is preserved, not included in this commit.

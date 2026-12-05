@@ -15,12 +15,21 @@
     "foundation-transformer-s0",
     "foundation-mingru-s0",
     "pytest:tests/test_q3a_subword_training.py::test_subword_post_optimizer_and_exact_resume[mingru]",
-    "pytest:tests/test_q3a_subword_training.py::test_subword_post_optimizer_and_exact_resume[transformer]"
+    "pytest:tests/test_q3a_subword_training.py::test_subword_post_optimizer_and_exact_resume[transformer]",
+    "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[mingru-sft_only]",
+    "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[mingru-lm_replay]",
+    "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[transformer-sft_only]",
+    "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[transformer-lm_replay]",
+    "recovery-transformer-sft_only-s0",
+    "recovery-transformer-lm_replay-s0",
+    "recovery-mingru-sft_only-s0",
+    "recovery-mingru-lm_replay-s0"
   ],
   "authorized_plan_ids": [
     "ba881daafbbd3334ba7c8b7f437415ec3f196e09ee921f5135022375c825f142",
     "ef827ca21a627ce714caaea1d0ab52b293f858e526e654358bbb633c36328660",
-    "c18fcecd62ada83af8de97752496dac7b89837197206b5d7398bd81f4b4eca41"
+    "c18fcecd62ada83af8de97752496dac7b89837197206b5d7398bd81f4b4eca41",
+    "a29c56edaf6ac8da04a38cfa662516c07ea47e41cffcc11297537d29ea5c93e2"
   ],
   "reason": "User-authorized Q3-A continuation; calibration2 cap exhausted and writing failed. One bounded subword foundation replacement per docs/Q3_A_FOUNDATION_PROTOCOL_20261126.vi.md: two seed-0 LM80M then SFT20M targets/model, maximum8x1100s soft drivers, real UI rate<=6 CU/h, balance>=20, observed balance-drop cap16CU, first-driver review mandatory. All post-matrix/other seeds/B/C/Q1/tokenizer fitting/purchases remain held. Preserve all negative runs.",
   "calibration_protocol": "docs/Q3_A_CALIBRATION2_PROTOCOL.vi.md",
@@ -28,5 +37,37 @@
   "foundation_protocol": "docs/Q3_A_FOUNDATION_PROTOCOL_20261126.vi.md",
   "subword_post_engineering_scope": "Existing user-authorized Q3-A optimizer/resume engineering checks: two static synthetic CPU tests only. No real subword post plan/run IDs or extra foundation seeds authorized by this preparation.",
   "resource_annex": "configs/q3a/foundation_resource_annex.json",
-  "resource_note": "The original eight-driver wording in reason is historical; prospective resource-only annex before invocation2 sets sixteen slots with the same sixteen-CU observed-drop cap. Exact learning plan/run IDs and all other holds remain unchanged."
+  "resource_note": "The original eight-driver wording in reason is historical; prospective resource-only annex before invocation2 sets sixteen slots with the same sixteen-CU observed-drop cap. Exact learning plan/run IDs and all other holds remain unchanged.",
+  "recovery_authorization_20261205": {
+    "source": "User explicitly requested diagnosis, repair and a small controlled Colab Pro+ recovery experiment on 5 December 2026",
+    "synthetic_engineering_tests": [
+      "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[mingru-sft_only]",
+      "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[mingru-lm_replay]",
+      "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[transformer-sft_only]",
+      "pytest:tests/test_q3a_recovery_training.py::test_target_balance_and_exact_resume[transformer-lm_replay]"
+    ],
+    "scientific_runs_release": "Current user explicitly authorizes this one bounded four-run recovery pair on Colab Pro+; no automatic expansion if writing fails.",
+    "tokenizer_fitting": false,
+    "other_seed_primary_matrix_B_C_Q1_training": false,
+    "new_paid_purchase": false,
+    "exact_plan_id": "a29c56edaf6ac8da04a38cfa662516c07ea47e41cffcc11297537d29ea5c93e2",
+    "exact_run_ids": [
+      "recovery-transformer-sft_only-s0",
+      "recovery-transformer-lm_replay-s0",
+      "recovery-mingru-sft_only-s0",
+      "recovery-mingru-lm_replay-s0"
+    ],
+    "maximum_total_new_training_targets": 8000000,
+    "resource_cap": {
+      "maximum_invocations": 3,
+      "seconds_per_invocation": 1100,
+      "first_invocation_seconds": 900,
+      "maximum_session_wall_seconds": 3600,
+      "maximum_observed_balance_drop": 6,
+      "minimum_available_cu": 20,
+      "maximum_observed_cu_per_hour": 6,
+      "purchase_authorized": false
+    },
+    "original_writing_thresholds_unchanged": true
+  }
 }

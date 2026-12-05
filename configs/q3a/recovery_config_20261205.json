@@ -1,0 +1,27 @@
+{
+  "context": 1024,
+  "pad_id": 50256,
+  "batch_size": 4,
+  "grad_clip": 1.0,
+  "targets_per_arm": 2000000,
+  "warmup_targets": 100000,
+  "learning_rate": 0.0003,
+  "minimum_lr": 3e-05,
+  "checkpoint_every_updates": 250,
+  "validation_every_updates": 2000,
+  "writing_recipe": "artifacts/q3a-recovery-20261205/writing-recipe.json",
+  "writing_recipe_sha256": "daa8a872e3c7547926ba266f159cdfa8b33144b9245ff68dfa089cbd857d97fd",
+  "resource_cap": {
+    "maximum_invocations": 3,
+    "seconds_per_invocation": 1100,
+    "first_invocation_seconds": 900,
+    "maximum_session_wall_seconds": 3600,
+    "maximum_observed_balance_drop": 6,
+    "minimum_available_cu": 20,
+    "maximum_observed_cu_per_hour": 6,
+    "purchase_authorized": false
+  },
+  "comparison": "same cleaned train pool/shared80M parent/2M total targets: SFT-only vs 1M SFT+1M LM replay",
+  "residual_mismatch": "SFT-target exposure, processed input tokens, FLOPs and time differ; equal total supervised targets is not equal instruction exposure or cost.",
+  "other_seeds_and_primary_24_runs_held": true
+}

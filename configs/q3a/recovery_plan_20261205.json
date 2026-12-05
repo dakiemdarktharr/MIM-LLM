@@ -1,0 +1,113 @@
+{
+  "purpose": "single bounded engineering recovery pair, not the primary 24-run study",
+  "foundation_plan": "configs/q3a/foundation_plan.json",
+  "foundation_plan_sha256": "943f27831248a10ece43b7f896bfc7cd6d5146e32c20b1d1d7864e01c1075300",
+  "foundation_plan_id": "c18fcecd62ada83af8de97752496dac7b89837197206b5d7398bd81f4b4eca41",
+  "data_dir": "data/processed/q3a-recovery-20261205-v2",
+  "data_manifest_sha256": "98bc215967b3353d4149469c6a2e18e0883649e58e288cd1769b836ca498f515",
+  "data_id": "894d635d93b1460d072cbff0cb83ed943e0b45652ab6807c150e102c4c83850c",
+  "parents": {
+    "transformer": {
+      "path": "artifacts/q3a-foundation-20261126/complete-parent-readback-c18/foundation-transformer-s0/lm-final.pt",
+      "sha256": "84ce54dc104013da04e98100b2654fa5bb122a24dcac275116b2a6751644b81c"
+    },
+    "mingru": {
+      "path": "artifacts/q3a-foundation-20261126/complete-parent-readback-c18/foundation-mingru-s0/lm-final.pt",
+      "sha256": "8dce2ef3500d04eda569d35caa02068891b324b1ecce1265a8896bd6fcf14338"
+    }
+  },
+  "models": {
+    "transformer": {
+      "config": {
+        "kind": "transformer",
+        "vocab_size": 50257,
+        "embedding_width": 64,
+        "width": 64,
+        "layers": 8,
+        "context": 1024,
+        "heads": 4,
+        "dropout": 0.0
+      },
+      "actual_parameters": 3681984,
+      "token_embeddings": 3216448,
+      "position_embeddings": 65536,
+      "other_parameters": 400000
+    },
+    "mingru": {
+      "config": {
+        "kind": "mingru",
+        "vocab_size": 50257,
+        "embedding_width": 64,
+        "width": 325,
+        "layers": 2,
+        "context": 1024,
+        "heads": 4,
+        "dropout": 0.0
+      },
+      "actual_parameters": 3682887,
+      "token_embeddings": 3216448,
+      "position_embeddings": 0,
+      "other_parameters": 466439
+    }
+  },
+  "config": {
+    "context": 1024,
+    "pad_id": 50256,
+    "batch_size": 4,
+    "grad_clip": 1.0,
+    "targets_per_arm": 2000000,
+    "warmup_targets": 100000,
+    "learning_rate": 0.0003,
+    "minimum_lr": 3e-05,
+    "checkpoint_every_updates": 250,
+    "validation_every_updates": 2000,
+    "writing_recipe": "artifacts/q3a-recovery-20261205/writing-recipe.json",
+    "writing_recipe_sha256": "daa8a872e3c7547926ba266f159cdfa8b33144b9245ff68dfa089cbd857d97fd",
+    "resource_cap": {
+      "maximum_invocations": 3,
+      "seconds_per_invocation": 1100,
+      "first_invocation_seconds": 900,
+      "maximum_session_wall_seconds": 3600,
+      "maximum_observed_balance_drop": 6,
+      "minimum_available_cu": 20,
+      "maximum_observed_cu_per_hour": 6,
+      "purchase_authorized": false
+    },
+    "comparison": "same cleaned train pool/shared80M parent/2M total targets: SFT-only vs 1M SFT+1M LM replay",
+    "residual_mismatch": "SFT-target exposure, processed input tokens, FLOPs and time differ; equal total supervised targets is not equal instruction exposure or cost.",
+    "other_seeds_and_primary_24_runs_held": true
+  },
+  "runs": [
+    {
+      "id": "recovery-transformer-sft_only-s0",
+      "kind": "transformer",
+      "arm": "sft_only",
+      "seed": 0
+    },
+    {
+      "id": "recovery-transformer-lm_replay-s0",
+      "kind": "transformer",
+      "arm": "lm_replay",
+      "seed": 0
+    },
+    {
+      "id": "recovery-mingru-sft_only-s0",
+      "kind": "mingru",
+      "arm": "sft_only",
+      "seed": 0
+    },
+    {
+      "id": "recovery-mingru-lm_replay-s0",
+      "kind": "mingru",
+      "arm": "lm_replay",
+      "seed": 0
+    }
+  ],
+  "implementation_fingerprints": {
+    "src/mim_llm/q3a_recovery.py": "a6a840060dde393583f7c458cdc965a2a3011d2ad37a05cf3ab7b87e19512852",
+    "scripts/run_q3a_recovery.py": "ef9ddbdbca080aa61707cd4e18664a9a08ffab528c45c3e6fdcfd917590f116a"
+  },
+  "test_locked": true,
+  "primary_expansion_authorized": false,
+  "plan_id": "a29c56edaf6ac8da04a38cfa662516c07ea47e41cffcc11297537d29ea5c93e2"
+}

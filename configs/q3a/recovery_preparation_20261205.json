@@ -1,0 +1,38 @@
+{
+  "as_of": "2026-12-05",
+  "plan_id": "a29c56edaf6ac8da04a38cfa662516c07ea47e41cffcc11297537d29ea5c93e2",
+  "data_id": "894d635d93b1460d072cbff0cb83ed943e0b45652ab6807c150e102c4c83850c",
+  "data_manifest_sha256": "98bc215967b3353d4149469c6a2e18e0883649e58e288cd1769b836ca498f515",
+  "source_preparation_sha256": "13dc3aeeee911e0b3e5a3f5d3beef49b3e42d97b0a57d6d51534232c0845e504",
+  "train_counts": {
+    "train-lm": {
+      "rows": 300169,
+      "texts_changed": 19519,
+      "texts_with_unresolved_e2_euro_fragment": 14468,
+      "targets": 66698823,
+      "sources": 300000
+    },
+    "train-sft": {
+      "rows": 271170,
+      "texts_changed": 10010,
+      "texts_with_unresolved_e2_euro_fragment": 3567,
+      "targets": 10674830,
+      "unconditional_rows": 135905,
+      "conditional_rows": 135265
+    }
+  },
+  "replacement_operations_across_LM_and_SFT": 90905,
+  "v1_v2_payload_bytes_equal_metadata_source_hash_updated_after_style_fix": true,
+  "validation_bytes_unchanged": true,
+  "test_access": false,
+  "tokenizer_fit": false,
+  "mask_shift_EOS_audit_train_rows": 256,
+  "new_synthetic_optimizer_resume_tests_passed": 4,
+  "retained_boundary_mask_loss_gradient_tests_passed": 4,
+  "writing_recipe_id": "f9d58e4dbd5d3dbf53d99b90cc5a91259ae5845d06e6c5f1cbdec58ecba76d0e",
+  "writing_recipe_sha256": "daa8a872e3c7547926ba266f159cdfa8b33144b9245ff68dfa089cbd857d97fd",
+  "prospective_new_development_sources": 16,
+  "old_review_source_overlap": 0,
+  "real_new_optimizer_updates": 0,
+  "Colab_rate_CU_measured": false
+}
