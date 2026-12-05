@@ -1,7 +1,7 @@
 {
   "as_of": "2026-12-05",
   "study": "Q3-A",
-  "goal_status": "saved_partial_author_ratings_and_AI_proposals_waiting_genuine_item_audit",
+  "goal_status": "author_audit_recorded_content_failed_primary_training_held",
   "plan_id": "c18fcecd62ada83af8de97752496dac7b89837197206b5d7398bd81f4b4eca41",
   "training_bundle_sha256": "b1c97087a3415fc4c1b65dc4fa5a8496917ded649087add55d40352bec55e5d9",
   "manual_handoff": {
@@ -71,7 +71,7 @@
     },
     {
       "id": "training_matrix",
-      "status": "two_seed0_parents_complete_author_gate_pending_primary_held",
+      "status": "two_parents_complete_expansion_held_after_author_confirmed_content_failure",
       "expected_foundation_parents": 6,
       "verified_complete_foundation_parents": 2,
       "current_audited_transformer_LM_targets": 80000000,
@@ -86,7 +86,8 @@
       "full_matrix_expansion_held": true,
       "evidence": [
         "configs/q3a/foundation_invocation13_results.json",
-        "configs/q3a/subword_post.template.json"
+        "configs/q3a/subword_post.template.json",
+        "configs/q3a/author_audit_outcome_20261205.json"
       ],
       "current_audited_mingru_LM_targets": 80000000,
       "current_audited_mingru_SFT_targets": 20000000,
@@ -111,7 +112,11 @@
         "foundation-transformer-s0": "8d8a5a20de709b59fa2b1508e383dd582c0f9adf03cef61884e37573e0577beb",
         "foundation-mingru-s0": "ae544a4e1baee5dc2a136d9b63e04f0e7ed8234dadd37c6c696ecf072d5ead27"
       },
-      "readback_after_VM_release_field_scope": "full foundation ZIP was read before release; secondary bundle and release receipt were read afterward"
+      "readback_after_VM_release_field_scope": "full foundation ZIP was read before release; secondary bundle and release receipt were read afterward",
+      "author_audit_bundle_raw_readback_verified": true,
+      "author_audit_bundle_sha256": "676cc7fe50bce6d2db3f17d671f5a3647426a412af42fca8f5ac6e1c8fc556f8",
+      "author_audit_bundle_payload_members_verified": 26,
+      "author_audit_bundle_bytes": 75150
     },
     {
       "id": "resource_budget",
@@ -143,12 +148,12 @@
     },
     {
       "id": "writing_feasibility",
-      "status": "partial_author_scores_saved_AI_proposals_unreviewed_not_a_gate_pass",
+      "status": "author_confirmed_AI_assisted_content_failed_strict_timing_metadata_incomplete",
       "must_precede_full_matrix": true,
       "manifest_receipt": "configs/q3a/foundation_writing_review_fp64_receipt.json",
       "prospective_rule": "configs/q3a/foundation_writing_rule.json",
       "real_subword_review_samples": 34,
-      "actual_human_labels": 0,
+      "actual_human_labels": 34,
       "author_only_feasibility_is_not_independent_validation": true,
       "posttraining_expansion_allowed": false,
       "decision": "pending",
@@ -158,18 +163,60 @@
       "evidence": [
         "configs/q3a/foundation_invocation13_results.json",
         "docs/Q3_A_WRITING_DECISION_20261127.vi.md",
-        "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md"
+        "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md",
+        "docs/Q3_A_AUTHOR_AUDIT_OUTCOME_20261205.vi.md",
+        "configs/q3a/author_audit_outcome_20261205.json"
       ],
-      "actual_human_labels_field_scope": "complete valid records, not the count of partially populated author rows",
+      "actual_human_labels_field_scope": "author-confirmed content records; timing-complete strict scorer records reported separately",
       "saved_partial_author_input_rows": 34,
       "saved_author_input_binary_fields_outside_domain": 12,
       "AI_proposed_items": 34,
-      "AI_proposals_human_reviewed": 0,
+      "AI_proposals_human_reviewed": 34,
       "AI_proposal_imported_as_human_labels": false,
       "assisted_author_audit_disclosure": "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md",
       "AI_proposed_follows_prefix_items": 12,
       "AI_author_audit_version": 2,
-      "source_binary_errors_preserved_in_original": true
+      "source_binary_errors_preserved_in_original": true,
+      "strict_metadata_complete_records": 0,
+      "author_confirmed_content_records": 34,
+      "actual_per_item_elapsed_seconds_known": false,
+      "decision_field_scope": "unchanged strict scorer requiring elapsed_seconds",
+      "content_criteria_passed": false,
+      "operational_decision": "hold_expansion_for_failed_writing_content",
+      "annotation_provenance": "AI-assisted author review, not independent or unassisted validation",
+      "human_review_source": "explicit user chat statement of full 34-item reading and unchanged judgments",
+      "by_run_content": {
+        "foundation-mingru-s0": {
+          "author_confirmed_items": 17,
+          "conditional_joint_passes": 6,
+          "conditional_denominator": 16,
+          "minimum_conditional_joint_passes": 12,
+          "unconditional_joint_pass": false,
+          "conditional_unclear": 10,
+          "conditional_self_consistent_zero": 2,
+          "conditional_fluency_ge3": 16,
+          "largest_normalized_identical_conditional_group": 1,
+          "content_screen_passed": false,
+          "actual_parameters": 3682887,
+          "role": "baseline_not_MIM"
+        },
+        "foundation-transformer-s0": {
+          "author_confirmed_items": 17,
+          "conditional_joint_passes": 7,
+          "conditional_denominator": 16,
+          "minimum_conditional_joint_passes": 12,
+          "unconditional_joint_pass": true,
+          "conditional_unclear": 9,
+          "conditional_self_consistent_zero": 0,
+          "conditional_fluency_ge3": 16,
+          "largest_normalized_identical_conditional_group": 1,
+          "content_screen_passed": false,
+          "actual_parameters": 3681984,
+          "role": "baseline_not_MIM"
+        }
+      },
+      "unreviewed_AI_imported_as_human_labels": false,
+      "AI_proposal_imported_as_human_labels_field_scope": "no automatic import of unreviewed AI proposals; author-confirmed AI-assisted values are separately retained"
     },
     {
       "id": "test_registration",
@@ -181,14 +228,16 @@
     },
     {
       "id": "real_human_evaluation",
-      "status": "not_collected_only_user_available_second_reader_missing",
+      "status": "author_AI_assisted_feasibility_confirmed_primary_two_reader_evaluation_not_collected",
       "reader_ids": [],
       "cost_estimate_evidence": "docs/Q3_A_ANNOTATION_FEASIBILITY.vi.md",
       "estimates_are_measurements": false,
       "available_readers_reported_by_user": 1,
       "second_reader_available": false,
       "author_only_validation_rubric_pilot_permitted": true,
-      "two_reader_confirmation_requirement_satisfied": false
+      "two_reader_confirmation_requirement_satisfied": false,
+      "author_feasibility_content_items_confirmed": 34,
+      "author_feasibility_is_independent_validation": false
     },
     {
       "id": "licensed_naturalistic_transfer",
@@ -230,7 +279,7 @@
     },
     {
       "id": "scientific_results_and_statistics",
-      "status": "secondary_validation_negative_retention_preserved_no_primary_results",
+      "status": "secondary_negative_retention_and_author_assisted_content_failure_no_primary_results",
       "must_report": "Each seed, paired source uncertainty, coverage/evasion, contradictions, fluency/general PPL, costs and negative results.",
       "primary_results_available": false,
       "warmup_statistics_available": true,
@@ -553,6 +602,17 @@
     "resolution": "User completed consent; real Drive mount/probe, source bundle, two warmups and post-deallocation authenticated cloud archive readback verified."
   },
   "blocked_audit": {
+    "state": "progress_author_review_resolved_content_failure_holds_primary_expansion",
+    "human_reading_confirmation_received": true,
+    "author_confirmed_content_items": 34,
+    "strict_elapsed_metadata_complete_records": 0,
+    "objective_complete": false,
+    "next_action": "preserve negative results and prospectively redesign or stop feasibility; no automatic replacement training",
+    "same_new_blocker_three_turn_threshold_claimed": false,
+    "next_scientific_decision_requires_genuine_ratings": false,
+    "Drive_reauthorization_needed": false
+  },
+  "author_audit_blocker_history_20261205": {
     "state": "saved_partial_author_inputs_and_AI_proposals_require_genuine_item_audit",
     "manual_access_blocker_resolved": true,
     "human_rating_request_sent": true,

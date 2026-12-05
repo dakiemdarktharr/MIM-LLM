@@ -28,34 +28,23 @@
   "recent_activity": {
     "date": "2026-12-05",
     "uses": [
-      "user-requested AI proposals for self_consistent, unclear and evidence on 34 fixed blinded samples",
-      "per-item exact source-excerpt verification and explicitly unreviewed audit material",
-      "preservation of partial author input, CSV byte/encoding checks and invalid binary-value audit"
+      "recording explicit author declaration of full 34-item audit",
+      "source-bound strict metadata check and separately disclosed content-only scoring",
+      "negative feasibility analysis, prospective next-step design and private Drive persistence"
     ],
-    "audit_evidence": "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md",
-    "AI_annotation_proposals": 34,
-    "human_labels_created": 0,
-    "human_review_completed": false,
-    "AI_proposals_imported_as_human_labels": false,
-    "primary_results_created": false,
+    "human_content_items_confirmed_by_user": 34,
+    "human_confirmation_source": "explicit user chat message, not inferred from unchanged CSV",
+    "annotation_provenance": "AI-assisted author review",
     "independent_validation_claimed": false,
+    "human_elapsed_time_fabricated": false,
+    "strict_metadata_complete_records": 0,
+    "primary_results_created": false,
     "compilation_performed": false,
     "optimizer_updates": 0,
-    "proprietary_Turnitout_engine_used": false,
+    "unreviewed_AI_imported_as_human_labels": false,
     "exact_application_version_for_this_activity": null,
     "model_identifier_still_unrecorded": true,
-    "historical_application_version_not_reverified_today": true,
-    "followup_follows_prefix": {
-      "date": "2026-12-05",
-      "AI_proposed_items": 12,
-      "version": 2,
-      "human_review_completed": false,
-      "original_values_preserved": true,
-      "other_prior_fields_changed": false,
-      "source_excerpts_verified": true,
-      "actual_audit_opened_in_Notepad": true,
-      "human_labels_imported": 0
-    }
+    "audit_evidence": "docs/Q3_A_AUTHOR_AUDIT_OUTCOME_20261205.vi.md"
   },
   "activity_history": [
     {
@@ -103,6 +92,38 @@
       "proprietary_Turnitout_engine_used": false,
       "compilation_performed": false,
       "model_identifier_still_unrecorded": true
+    },
+    {
+      "date": "2026-12-05",
+      "uses": [
+        "user-requested AI proposals for self_consistent, unclear and evidence on 34 fixed blinded samples",
+        "per-item exact source-excerpt verification and explicitly unreviewed audit material",
+        "preservation of partial author input, CSV byte/encoding checks and invalid binary-value audit"
+      ],
+      "audit_evidence": "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md",
+      "AI_annotation_proposals": 34,
+      "human_labels_created": 0,
+      "human_review_completed": false,
+      "AI_proposals_imported_as_human_labels": false,
+      "primary_results_created": false,
+      "independent_validation_claimed": false,
+      "compilation_performed": false,
+      "optimizer_updates": 0,
+      "proprietary_Turnitout_engine_used": false,
+      "exact_application_version_for_this_activity": null,
+      "model_identifier_still_unrecorded": true,
+      "historical_application_version_not_reverified_today": true,
+      "followup_follows_prefix": {
+        "date": "2026-12-05",
+        "AI_proposed_items": 12,
+        "version": 2,
+        "human_review_completed": false,
+        "original_values_preserved": true,
+        "other_prior_fields_changed": false,
+        "source_excerpts_verified": true,
+        "actual_audit_opened_in_Notepad": true,
+        "human_labels_imported": 0
+      }
     }
   ],
   "application_version_verified_on": "2026-11-27",

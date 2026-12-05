@@ -111,6 +111,20 @@ have now completed their declared schedule, with 216,366 updates and
 statistics were checked equal; byte hashes may differ because of serialization.
 This completes two of the six planned parents, not the primary study.
 
+On 5 December, the author declared reading all 34 fixed samples and retaining
+the AI-proposed judgments. This is AI-assisted author review with anchoring
+risk, not independent validation. Under the unchanged content criteria,
+Transformer passes 7/16 conditional items and minGRU passes 6/16, below the
+required 12/16 for each. Only Transformer passes its unconditional item.
+Nineteen of 32 conditional items are marked unclear; the largest normalized
+identical-output group is one for each backbone. These descriptive validation
+findings hold further parent seeds and the controlled post-training matrix.
+Per-item reading times remain unknown and were not imputed. The original
+strict scorer therefore remains pending for incomplete metadata; the separate
+content-only summary is neither a formal passing receipt nor a primary result.
+Supplied fluency scores were preserved: 16 items are both fluency five and
+unclear, motivating rubric calibration before any main human evaluation.
+
 The proposed post-training design has four conditions, two backbones and three
 training seeds: 24 exact-budget runs of 2M response targets, or 48M post targets.
 It requires six genuine seed-matched foundation parents with the same corpus,
@@ -186,7 +200,9 @@ It uses the one available author-reader with limited model-ID blinding;
 no independent human-validation claim follows from it. All 34 fixed FP64
 outputs now exist: no empty or capped sample was observed, all emitted EOS,
 and each backbone produced 16 distinct conditional outputs. These counts do
-not establish format, fluency or consistency. No real panel ratings exist yet.
+not establish format, fluency or consistency. The subsequent AI-assisted author
+review and its failed content screen are reported above; incomplete timing
+metadata and absence of independent raters remain explicit limitations.
 
 Final-test release requires all 24 complete post checkpoints, a fixed decoding
 policy, reviewed writing/validation evidence and a hash-bound local analysis

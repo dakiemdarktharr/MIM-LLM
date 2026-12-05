@@ -811,3 +811,51 @@ receipt0d13a3a4c77342dbd28bf6d9ed3f2845046ba3eb375d076a00adbb415b566232.
 All private content remains ignored/local; public provenance addendum only.
 Next real per-item author audit/corrections/time/provenance before scoring or
 expansion. No research-results/submitted/accepted/published milestone.
+
+
+### 2026-12-05 — Author audit confirmed; content failure holds Q3-A expansion
+
+UTC 2026-12-05T15:42:58.085849+00:00. User initially reported saving an audited V2, but bytes303bcaf2...
+still matched original pending draft,34pending/time fields blank. Scoped project/
+Downloads/Documents/Desktop/OneDrive and Recent-link search found no alternate
+CSV; no connected Excel session/workbook identified. User then explicitly stated
+they read all34 and retain every proposal. Recorded exact statement/attestation
+d68d5efba143526a3fabc5530b62a891d8ed02d947ab76b5a6bbfb81782313bf, not inferred
+from timestamps. New accepted-version/canonical content CSV preserves original
+values and AI-assisted provenance, no unknown time imputed. Originals/v1/v2 kept.
+Private mapping opened only after reading confirmation, binder verifies unchanged
+34source outputs and displayed packet. Original strict scorer returnedpending/
+0timing-complete records; separately scored frozen content criteria without
+changing thresholds or pretending metadata complete. Author-confirmed content34:
+Transformer3,681,984params7/16conditionaljoint>=12required, unconditionalpass;
+minGRU3,682,887params6/16, unconditionalfail. Bothbaseline/notMIM. Unclear9/16T,
+10/16M; total20/34inclunconditional. Largestnormalizedduplicategroup1each.
+Allconditionalfluency>=3;16totalitemsfluency5ANDunclear1 flaggedrubriccalibration,
+not silently relabelled. Singleauthor/AIanchoring/selectedvalidation limitations
+preserved; no inter-rater/population/primary A1-A2 or chat-readiness claim.
+
+Reporta31ad5a5a027c5fb925b1fefa1766176a9cfcd120113bbe18b82ae6b3558feef;
+canonicalCSV9e8a8bebd810b19089a712f0cc7af87616161fbe90ea332b1bee945d2ff075c3;
+rule590471e3dc722b083e95473c6b3648b18aab7abf0c5746ad1e5d6358d4da7910unchanged.
+Publicaggregateconfigs/q3a/author_audit_outcome_20261205.json, datedoutcomedoc and
+EnglishTeXsource updated; no compiler. Static source-only citation check follows.
+Primary24post/seeds remainheld because content insufficient; missing timing is
+not the sole reason and human reading confirmation is no longer outstanding.
+No new calibration/parent selection/decode hunting/permission IDs or optimizer.
+Existing negative300source generalPPL9.41->83.44T/11.57->125.22M kept; no matched
+continuedLM so no causal diagnosis. Prepared explicit prospective recovery steps
+(audit contracts, one matched-budget pair, predeclared development panel,
+actual resource cap/IDs and stop/merge), not a claimed effective fix/newrun release.
+
+Driveprofile matched requested account; existing sessions folder verified through
+connector, no repeatedgrant/reset/sharingchange/runtimeallocation. Private ZIP
+75150bytes/26payload+manifest SHA676cc7fe50bce6d2db3f17d671f5a3647426a412af42fca8f5ac6e1c8fc556f8
+uploaded and rawdownload+everypayloadhash verified. Private IDs/URL retained only
+local/vault. Full original foundationweights/metrics already stored, not replaced.
+No extraCU purchase, B/C/Q1/tokenizer/test/LaTeX. NativeColabCLI considered but
+Windowsunsupported/noWSL; no runtime needed for artifact audit. A mistaken source
+filename read returnednotfound; inspected actual foundation_review implementation
+instead, no source mutation. A documentation append patch first had a wrong
+context line; corrected the anchor before any record helper ran, no data effect.
+No draft-with-primary-results/submitted/accepted/published milestone. Other dirty
+Q2/ReadTrace/PathSynergy work preserved.
