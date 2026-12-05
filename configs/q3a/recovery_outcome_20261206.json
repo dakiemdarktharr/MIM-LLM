@@ -1,0 +1,604 @@
+{
+  "as_of_local": "2026-12-06 Asia/Saigon",
+  "utc": "2026-12-05T17:13:08.403706+00:00",
+  "status": "four recovery runs complete; unchanged writing screen pending genuine labels",
+  "plan_id": "a29c56edaf6ac8da04a38cfa662516c07ea47e41cffcc11297537d29ea5c93e2",
+  "recipe_id": "f9d58e4dbd5d3dbf53d99b90cc5a91259ae5845d06e6c5f1cbdec58ecba76d0e",
+  "prospective_preparation_commit": "7f68cb917c3657a9deb36fdf71c301b75dc3aa20",
+  "training_targets_total": 8000000,
+  "optimizer_updates_total": 40346,
+  "by_run": {
+    "recovery-transformer-sft_only-s0": {
+      "run": {
+        "id": "recovery-transformer-sft_only-s0",
+        "kind": "transformer",
+        "arm": "sft_only",
+        "seed": 0
+      },
+      "actual_parameters": 3681984,
+      "stats": {
+        "targets": 2000000,
+        "input_tokens": 3328197,
+        "updates": 12703,
+        "train_seconds": 393.87034212900807,
+        "validation_seconds": 7.231846074000259,
+        "tasks": {
+          "sft": {
+            "targets": 2000000,
+            "epoch": 0,
+            "cursor": 50810,
+            "updates": 12703,
+            "input_tokens": 3328197
+          }
+        }
+      },
+      "complete": true,
+      "initial_sha256": "88f3a4c4c32a7d5451303982f1c2816954b8c6185fec443ec6fefb2cac077c78",
+      "latest_sha256": "04c434f70b8f0264dfd8192dbb7fce9ebbf552bd7b3d7b473ac8ac2bcbd3be4f",
+      "final_sha256": "8c65afd0c628f174dfdcfc6fb029bb3c42a93af9f2080c5bd42992f3a9272404",
+      "initial_model_equal_parent": true,
+      "metrics_contiguous_and_quotas_reconciled": true,
+      "all_final_parameters_and_step_metrics_finite": true,
+      "role": "baseline_not_MIM",
+      "language": {
+        "lm": {
+          "nll_nats_per_target": 3.7435730129642666,
+          "perplexity": 42.24867587030556,
+          "perplexity_clipped": false,
+          "targets": 61573,
+          "windows": 300,
+          "sources": 300,
+          "uncertainty": {
+            "nll_ci95": [
+              3.626324815957351,
+              3.858112759154225
+            ],
+            "perplexity_ci95": [
+              37.57446945670616,
+              47.37585729399036
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 300,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        },
+        "sft": {
+          "nll_nats_per_target": 2.0802706136596334,
+          "perplexity": 8.006635326039756,
+          "perplexity_clipped": false,
+          "targets": 12192,
+          "windows": 312,
+          "sources": 156,
+          "uncertainty": {
+            "nll_ci95": [
+              1.9826178482584471,
+              2.187165979958535
+            ],
+            "perplexity_ci95": [
+              7.2617282266694465,
+              8.909926390123596
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 156,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        }
+      },
+      "numerical": {
+        "passed": true,
+        "max_absolute_logit_error": 1.9895196601282805e-13,
+        "max_argmax_disagreements": 0,
+        "max_decode_policy_L1": 7.433512356005978e-14,
+        "cases": [
+          {
+            "batch": 3,
+            "tokens": 641
+          },
+          {
+            "batch": 1,
+            "tokens": 1024
+          }
+        ],
+        "proof_sha256": "ca8fcb654ad302deb53b02079fe8cdc4b82fe062fc067d4ebf9402313f6f1ef3"
+      },
+      "sample_diagnostics": {
+        "outputs": 17,
+        "conditional_outputs": 16,
+        "empty_outputs": 0,
+        "generation_cap_reached": 0,
+        "contains_literal_mojibake_e2_euro_fragment": 0,
+        "largest_normalized_identical_conditional_group": 1,
+        "human_writing_pass": null
+      },
+      "peak_cuda_allocated_bytes_across_chunks": 592814592
+    },
+    "recovery-transformer-lm_replay-s0": {
+      "run": {
+        "id": "recovery-transformer-lm_replay-s0",
+        "kind": "transformer",
+        "arm": "lm_replay",
+        "seed": 0
+      },
+      "actual_parameters": 3681984,
+      "stats": {
+        "targets": 2000000,
+        "input_tokens": 2660375,
+        "updates": 7470,
+        "train_seconds": 239.45340533500217,
+        "validation_seconds": 4.084154101000024,
+        "tasks": {
+          "sft": {
+            "targets": 1000000,
+            "epoch": 0,
+            "cursor": 25387,
+            "updates": 6347,
+            "input_tokens": 1660375
+          },
+          "lm": {
+            "targets": 1000000,
+            "epoch": 0,
+            "cursor": 4489,
+            "updates": 1123,
+            "input_tokens": 1000000
+          }
+        }
+      },
+      "complete": true,
+      "initial_sha256": "22df419dd19aabf4ff29f87b82c140fc72d32e19fed79a62bfe36f1add9ca91a",
+      "latest_sha256": "4202215243ed29b4065a22d528b0471cdd8776e42cceaf68461316d7fa62a5cf",
+      "final_sha256": "8b771c67a19d74edde9c0d19e1f07897ddc09d5969d017d1cd56e75c2366b5d4",
+      "initial_model_equal_parent": true,
+      "metrics_contiguous_and_quotas_reconciled": true,
+      "all_final_parameters_and_step_metrics_finite": true,
+      "role": "baseline_not_MIM",
+      "language": {
+        "lm": {
+          "nll_nats_per_target": 2.4125420029419296,
+          "perplexity": 11.162299710149503,
+          "perplexity_clipped": false,
+          "targets": 61573,
+          "windows": 300,
+          "sources": 300,
+          "uncertainty": {
+            "nll_ci95": [
+              2.3596529663219825,
+              2.4633226988211687
+            ],
+            "perplexity_ci95": [
+              10.587276673270482,
+              11.743767787584943
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 300,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        },
+        "sft": {
+          "nll_nats_per_target": 2.0833659115103678,
+          "perplexity": 8.031456642021588,
+          "perplexity_clipped": false,
+          "targets": 12192,
+          "windows": 312,
+          "sources": 156,
+          "uncertainty": {
+            "nll_ci95": [
+              1.989404698229652,
+              2.183975644360954
+            ],
+            "perplexity_ci95": [
+              7.311180108107423,
+              8.881546030297313
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 156,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        }
+      },
+      "numerical": {
+        "passed": true,
+        "max_absolute_logit_error": 5.699885008425554e-13,
+        "max_argmax_disagreements": 0,
+        "max_decode_policy_L1": 2.452773227579197e-13,
+        "cases": [
+          {
+            "batch": 3,
+            "tokens": 641
+          },
+          {
+            "batch": 1,
+            "tokens": 1024
+          }
+        ],
+        "proof_sha256": "9fccf3decad269e3b711dae77beee3907034ced89e07ae6353f5dda58fc10f9e"
+      },
+      "sample_diagnostics": {
+        "outputs": 17,
+        "conditional_outputs": 16,
+        "empty_outputs": 0,
+        "generation_cap_reached": 0,
+        "contains_literal_mojibake_e2_euro_fragment": 0,
+        "largest_normalized_identical_conditional_group": 1,
+        "human_writing_pass": null
+      },
+      "peak_cuda_allocated_bytes_across_chunks": 1892740608
+    },
+    "recovery-mingru-sft_only-s0": {
+      "run": {
+        "id": "recovery-mingru-sft_only-s0",
+        "kind": "mingru",
+        "arm": "sft_only",
+        "seed": 0
+      },
+      "actual_parameters": 3682887,
+      "stats": {
+        "targets": 2000000,
+        "input_tokens": 3328197,
+        "updates": 12703,
+        "train_seconds": 159.50342301199657,
+        "validation_seconds": 4.915846238999848,
+        "tasks": {
+          "sft": {
+            "targets": 2000000,
+            "epoch": 0,
+            "cursor": 50810,
+            "updates": 12703,
+            "input_tokens": 3328197
+          }
+        }
+      },
+      "complete": true,
+      "initial_sha256": "bfc81ea2b91736f93736c5763df812c71130149970066dff6ca8538af945b29d",
+      "latest_sha256": "a2812cbe234947641e03baff4e509cc057cdc283d417ccffc6fd34ea9d392900",
+      "final_sha256": "3132483f82d97b0b04551e64eca46473512f4bdad4da537dcc830a686bb42254",
+      "initial_model_equal_parent": true,
+      "metrics_contiguous_and_quotas_reconciled": true,
+      "all_final_parameters_and_step_metrics_finite": true,
+      "role": "baseline_not_MIM",
+      "language": {
+        "lm": {
+          "nll_nats_per_target": 3.9795705313174055,
+          "perplexity": 53.49405527202917,
+          "perplexity_clipped": false,
+          "targets": 61573,
+          "windows": 300,
+          "sources": 300,
+          "uncertainty": {
+            "nll_ci95": [
+              3.834938496693457,
+              4.131812654958215
+            ],
+            "perplexity_ci95": [
+              46.29058055663193,
+              62.29073226636883
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 300,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        },
+        "sft": {
+          "nll_nats_per_target": 2.2327382600563457,
+          "perplexity": 9.325366428658572,
+          "perplexity_clipped": false,
+          "targets": 12192,
+          "windows": 312,
+          "sources": 156,
+          "uncertainty": {
+            "nll_ci95": [
+              2.1287138544118633,
+              2.3406338331633125
+            ],
+            "perplexity_ci95": [
+              8.404051024445131,
+              10.387818620484381
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 156,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        }
+      },
+      "numerical": {
+        "passed": true,
+        "max_absolute_logit_error": 4.796163466380676e-14,
+        "max_argmax_disagreements": 0,
+        "max_decode_policy_L1": 1.4599270143494936e-14,
+        "cases": [
+          {
+            "batch": 3,
+            "tokens": 641
+          },
+          {
+            "batch": 1,
+            "tokens": 1024
+          }
+        ],
+        "proof_sha256": "0fb47bfd8d767993ee879b3d20acd05b8b4286b648ceaf6dacedc895d2547088"
+      },
+      "sample_diagnostics": {
+        "outputs": 17,
+        "conditional_outputs": 16,
+        "empty_outputs": 0,
+        "generation_cap_reached": 0,
+        "contains_literal_mojibake_e2_euro_fragment": 0,
+        "largest_normalized_identical_conditional_group": 1,
+        "human_writing_pass": null
+      },
+      "peak_cuda_allocated_bytes_across_chunks": 592781824
+    },
+    "recovery-mingru-lm_replay-s0": {
+      "run": {
+        "id": "recovery-mingru-lm_replay-s0",
+        "kind": "mingru",
+        "arm": "lm_replay",
+        "seed": 0
+      },
+      "actual_parameters": 3682887,
+      "stats": {
+        "targets": 2000000,
+        "input_tokens": 2660375,
+        "updates": 7470,
+        "train_seconds": 103.01299223099579,
+        "validation_seconds": 2.7912758969998777,
+        "tasks": {
+          "sft": {
+            "targets": 1000000,
+            "epoch": 0,
+            "cursor": 25387,
+            "updates": 6347,
+            "input_tokens": 1660375
+          },
+          "lm": {
+            "targets": 1000000,
+            "epoch": 0,
+            "cursor": 4489,
+            "updates": 1123,
+            "input_tokens": 1000000
+          }
+        }
+      },
+      "complete": true,
+      "initial_sha256": "1fb57f1e2ba0dcfd40ca4ed532680bdc79b2394b136cc1d96c6a549a97ccc1cc",
+      "latest_sha256": "c2ed7b6feed93415a036bd0c1a1571ba86633f0129de171eba3a42f388325046",
+      "final_sha256": "1656124ecc37f28678370e68229f63713cf3809af93e4bd70cc204cd1768de3c",
+      "initial_model_equal_parent": true,
+      "metrics_contiguous_and_quotas_reconciled": true,
+      "all_final_parameters_and_step_metrics_finite": true,
+      "role": "baseline_not_MIM",
+      "language": {
+        "lm": {
+          "nll_nats_per_target": 2.608288644521798,
+          "perplexity": 13.575797944327757,
+          "perplexity_clipped": false,
+          "targets": 61573,
+          "windows": 300,
+          "sources": 300,
+          "uncertainty": {
+            "nll_ci95": [
+              2.555077538493003,
+              2.659891408384469
+            ],
+            "perplexity_ci95": [
+              12.872297717394106,
+              14.294736725837138
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 300,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        },
+        "sft": {
+          "nll_nats_per_target": 2.242752969169453,
+          "perplexity": 9.419226466836209,
+          "perplexity_clipped": false,
+          "targets": 12192,
+          "windows": 312,
+          "sources": 156,
+          "uncertainty": {
+            "nll_ci95": [
+              2.1427873662954977,
+              2.346701488220392
+            ],
+            "perplexity_ci95": [
+              8.523161723374065,
+              10.45103992925075
+            ],
+            "perplexity_ci_clipped": false,
+            "source_clusters": 156,
+            "draws": 2000,
+            "seed": 2026,
+            "scope": "whole-source resampling conditional on this trained checkpoint; not across-training-seed uncertainty"
+          }
+        }
+      },
+      "numerical": {
+        "passed": true,
+        "max_absolute_logit_error": 4.796163466380676e-14,
+        "max_argmax_disagreements": 0,
+        "max_decode_policy_L1": 1.4735066465598745e-14,
+        "cases": [
+          {
+            "batch": 3,
+            "tokens": 641
+          },
+          {
+            "batch": 1,
+            "tokens": 1024
+          }
+        ],
+        "proof_sha256": "0eab1fc4f6ad2c2268f38d2f90978eb43fb01e1aa13eb1ae057511fae11ddc98"
+      },
+      "sample_diagnostics": {
+        "outputs": 17,
+        "conditional_outputs": 16,
+        "empty_outputs": 0,
+        "generation_cap_reached": 0,
+        "contains_literal_mojibake_e2_euro_fragment": 1,
+        "largest_normalized_identical_conditional_group": 1,
+        "human_writing_pass": null
+      },
+      "peak_cuda_allocated_bytes_across_chunks": 1556912128
+    }
+  },
+  "paired_source_secondary_analysis": {
+    "transformer": {
+      "lm": {
+        "replay_minus_sft_only_NLL_nats_per_target": -1.3310310100223361,
+        "paired_source_bootstrap_95_percentile_interval": [
+          -1.434106718342479,
+          -1.2311798582497988
+        ],
+        "replay_divided_by_sft_only_PPL": 0.26420472311168747,
+        "PPL_ratio_95_percentile_interval": [
+          0.2383281631323593,
+          0.29194791723694424
+        ],
+        "sources": 300,
+        "targets": 61573,
+        "draws": 2000,
+        "resampling_unit": "whole source story, paired across arms",
+        "seed": 20261205,
+        "scope": "descriptive secondary analysis conditional on these fixed checkpoints, not across-training-seed uncertainty or primary test"
+      },
+      "sft": {
+        "replay_minus_sft_only_NLL_nats_per_target": 0.0030952978507349633,
+        "paired_source_bootstrap_95_percentile_interval": [
+          -0.009677653711932573,
+          0.016593790811382843
+        ],
+        "replay_divided_by_sft_only_PPL": 1.0031000932315615,
+        "PPL_ratio_95_percentile_interval": [
+          0.9903690240802242,
+          1.0167322324552839
+        ],
+        "sources": 156,
+        "targets": 12192,
+        "draws": 2000,
+        "resampling_unit": "whole source story, paired across arms",
+        "seed": 20261205,
+        "scope": "descriptive secondary analysis conditional on these fixed checkpoints, not across-training-seed uncertainty or primary test"
+      }
+    },
+    "mingru": {
+      "lm": {
+        "replay_minus_sft_only_NLL_nats_per_target": -1.3712818867956102,
+        "paired_source_bootstrap_95_percentile_interval": [
+          -1.5132791696742651,
+          -1.2461192158090049
+        ],
+        "replay_divided_by_sft_only_PPL": 0.2537814318860622,
+        "PPL_ratio_95_percentile_interval": [
+          0.22018676307912077,
+          0.2876188203907981
+        ],
+        "sources": 300,
+        "targets": 61573,
+        "draws": 2000,
+        "resampling_unit": "whole source story, paired across arms",
+        "seed": 20261205,
+        "scope": "descriptive secondary analysis conditional on these fixed checkpoints, not across-training-seed uncertainty or primary test"
+      },
+      "sft": {
+        "replay_minus_sft_only_NLL_nats_per_target": 0.010014709113108887,
+        "paired_source_bootstrap_95_percentile_interval": [
+          -0.005436608902296067,
+          0.02498575279765371
+        ],
+        "replay_divided_by_sft_only_PPL": 1.0100650241355882,
+        "PPL_ratio_95_percentile_interval": [
+          0.9945781427108581,
+          1.0253005127564983
+        ],
+        "sources": 156,
+        "targets": 12192,
+        "draws": 2000,
+        "resampling_unit": "whole source story, paired across arms",
+        "seed": 20261205,
+        "scope": "descriptive secondary analysis conditional on these fixed checkpoints, not across-training-seed uncertainty or primary test"
+      }
+    }
+  },
+  "resources": {
+    "remote_GPU": "NVIDIA L4",
+    "remote_Torch": "2.14.1+cu130",
+    "remote_Python": "3.13.16",
+    "local_evaluation_Torch": "2.10.0+cu128",
+    "actual_driver_invocations": 2,
+    "driver_wall_seconds_including_exports": 1075.707795304,
+    "optimizer_step_seconds_sum": 895.8401627070026,
+    "optimizer_step_GPU_hours_sum": 0.24884448964083405,
+    "UI_CU_before": 562.14,
+    "UI_CU_after_release": 561.01,
+    "observed_CU_drop_not_invoice": 1.13,
+    "active_sessions_after_release": 0,
+    "UI_rate_after_release": 0,
+    "extra_purchase": false,
+    "FLOPs": "not measured; total targets do not equalize input tokens, SFT exposure, updates or FLOPs",
+    "first_kernel_to_release_request_seconds": 1552.4647147655487,
+    "exact_allocation_to_release_wall_seconds": null,
+    "local_evaluation_v2_wall_seconds": 493.410769,
+    "interrupted_v1_exact_duration_seconds": null
+  },
+  "evidence": {
+    "final_training_archive_bytes": 351131821,
+    "final_training_archive_sha256": "64c26d2397cb547f9830dc4bfda9ae70bc0d705b3bc2f4dec35f306024f74d79",
+    "independent_payloads_verified": 26,
+    "local_readback_report_sha256": "dde9776ec2a2374e6a236f869ad9f4d09d3fa4156e6c61cb1190b8847abf6b10",
+    "samples_sha256": "5e27b879263f6996981df879f1ca44fb043f31c66d8a3df24f31155c25758091",
+    "reader_packet_sha256": "160a7302ab41c64786ffc1d08936b9442f39a2daf78a8a5c1719da08119c408c",
+    "reader_markdown_sha256": "e3d26cb9b48c1abe58d577aa0878a4be99e33d8126110a65c7203a585817ca2f",
+    "blank_labels_sha256": "3cc64862f9973c7a37cda18bb3c03a02bd9351f0b5c93fbd9530dac1bf337265",
+    "evaluation_completed_sha256": "ffa92d046537f64880977042ced559b0e0a233a16abd4697a89b539329238658",
+    "rule_sha256": "590471e3dc722b083e95473c6b3648b18aab7abf0c5746ad1e5d6358d4da7910",
+    "interrupted_v1_first34_samples_equal_repeated_v2": true,
+    "scorer_integrity_receipt_sha256": "bdd9eb857be602e49ce36add5e1b320cf166b438d48e47d428443c873adbfa93",
+    "writing_pending_receipt_sha256": "4d1b67b6b47c8e32883091a4ed7d7dd86c2968a388ec98f53be2149951ad2987"
+  },
+  "human_labels": 0,
+  "writing_gate": "pending",
+  "thresholds_changed": false,
+  "main_study_expansion_authorized": false,
+  "primary_test_access": false,
+  "latex_compiled": false,
+  "scientific_paper_milestones": {
+    "draft_with_primary_results": false,
+    "submitted": false,
+    "accepted": false,
+    "published": false
+  },
+  "limitations": [
+    "One seed and one fixed development panel; no independent human evaluation.",
+    "Both arms use finite-cleaned training data. This experiment cannot isolate preprocessing effects.",
+    "Compared with the old20M SFT trajectory, budget, schedule and data differ; preserve the old failure rather than calling this a single-factor repair.",
+    "Matched total target tokens do not match SFT targets, input tokens, optimizer steps, source exposure, GPU time or FLOPs.",
+    "Good heldout perplexity does not establish event consistency, writing quality, chat readiness, a MIM benefit or journal acceptance.",
+    "Ambiguous mojibake remains in training data; finite repair is not full corpus sanitation."
+  ],
+  "assistant_qualitative_inspection": {
+    "selection": "first conditional + unconditional per declared run; 8 outputs, no resampling",
+    "provenance": "assistant qualitative engineering inspection, not human rubric annotation",
+    "human_labels_created": 0,
+    "observations": [
+      "Unexplained name/entity shifts and awkward or unclear phrases remain in selected outputs.",
+      "Selected minGRU/replay conditional abandons the Timmy/Miss Sue prefix for another cast.",
+      "minGRU/replay unconditional contains two sentences despite the exact-three request.",
+      "No population writing failure rate or formal screen pass is inferred from this inspection."
+    ],
+    "private_record_sha256": "27ff62be468ce1be24730db7f65c44868262fd08a12cf290fc75b5a45dadcd4f"
+  }
+}

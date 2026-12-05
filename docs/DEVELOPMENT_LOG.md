@@ -891,3 +891,64 @@ Windows/no WSL: reuse connector/browser. Canonical FP64 evaluation and 68 blinde
 fresh development outputs follow actual completion; no invented human labels,
 no automatic primary release. Protocol docs/Q3_A_RECOVERY_PROTOCOL_20261205.vi.md.
 Other dirty Q2/ReadTrace/PathSynergy work is preserved, not included in this commit.
+
+### 2026-12-06 — Controlled Q3-A recovery complete; writing remains pending
+
+Executed prospective plan a29c56edaf6ac8da04a38cfa662516c07ea47e41cffcc11297537d29ea5c93e2
+(preparation commit7f68cb917c3657a9deb36fdf71c301b75dc3aa20 before updates).
+Four seed0 baseline runs, each2M targets, total8M/40346updates; Transformer3681984
+and minGRU3682887 actual unique parameters. Two branches/backbone share exact LM80M
+parent, freshoptimizer. Both use finite-cleaned train pool; no tokenizerfit/test.
+SFT-only2M versus1M SFT+1M LM replay intentionally differs in SFT/source exposure,
+inputtokens, updatecounts and compute; not a one-factor comparison with old20M SFT.
+General300source/61573target FP64 PPL: T42.24868->11.16230, M53.49406->13.57580;
+SFTPPL8.00664vs8.03146 and9.32537vs9.41923. Paired whole-source2000draw bootstrap
+recorded as secondary fixed-checkpoint analysis, not across-seed uncertainty or
+primary test. Both replay PPLs remain above old LM80M stage. Original c18 failure
+and accepted AI-assisted author review remain negative history.
+
+NVIDIA L4 (T4 unavailable), remoteTorch2.14.1+cu130/Python3.13.16; two drivers
+862.3140s+213.3937s incl exports, optimizer895.8402s total(0.24884GPUh).
+Firstkernel->release-request1552.4647s excludes earlier allocationdelay/laterflush;
+exact allocated wall not claimed. Reused current Drive permission, no manual user
+step/newgrant; flushed/unassigned and UI0sessions/rate0. Observed CU562.14->561.01,
+drop1.13, not invoice attribution. No extraCU/subscription. Full checkpoints hold
+optimizer/RNG/task cursors; initial tensors=parents, final=latest, exactquotas,
+all40346stepmetrics contiguous and finite. Final ZIP351131821bytes SHA
+64c26d2397cb547f9830dc4bfda9ae70bc0d705b3bc2f4dec35f306024f74d79 independently
+downloaded in4parts and26payloads verified. Original/code/data/initial/latest/
+previous/final and environment/budget/session logs retained on private Drive.
+
+CPU canonical check fourfinals passed full/cache/step/causality/reset at3x641 and
+1x1024, maxabsolute5.70e-13(<1e-10), argmax0, maxdecodeL1=2.46e-13(<1e-4),
+weights unchanged. CPUv1 interrupted externally after2models/34samples; retained.
+Durable hidden CPUv2 ran same frozen source/recipe/weights, exit0; first34samples
+exactly equal v1. No scientific optimizer rerun/output selection. All68outputs
+fixed/shuffled, no empty/capped output; largestnormalizedduplicategroup1 perrun.
+One minGRU/replay literal mojibake fragment remains. Assistant inspection of first
+conditional+unconditional/run(8outputs) found entity/name drift, unclear phrases,
+prefix abandonment and an exact-three request answered in two sentences. Explicit
+engineering observations, not human labels or a population failure rate: replay
+helps retention but has not established adequate conditional writing.
+
+Added bound68item scorer using unchanged rule590471e3...; actual blank packet
+pending0complete records. Rejected tampered display, reduced-threshold file and
+binary2 in malformed copies; actual humanlabels0, no label/time imputation. Keep
+12/16 perrun + unconditionalpass + duplicatecap4. General PPL does not release
+primary24, B/C/Q1 or chat readiness. FLOPs notmeasured; no Q3 LaTeX build, primary
+results manuscript/submission/acceptance/publication milestone. Full report
+ docs/Q3_A_RECOVERY_OUTCOME_20261206.vi.md and structured outcome JSON.
+
+Private evaluation ZIP2891655bytes SHA
+604f71deacab40b13e3e4215d7991b6425dfb92a82528e18379078f1b3283071 uploaded and
+independently downloaded; all70payloads verified including outputs/per-source
+language/stepmetrics/numerical proofs/blanklabels/recipes/source and metadata.
+Cloud artifacts remain private; raw stories/weights/labels not staged. Obsidian
+2026-12-06 log and Q3-A overview/plan/development log updated. Unique-parameter
+auditor fixed tied-state_dict double counting; default Python lackedTorch so used
+existing venv. A Windows command-length rejection was resolved via private JSON;
+UI editor/indentation checks were corrected before driver execution. One report
+append patch anchor was corrected before execution. No scientific source/threshold
+relaxation or extra training resulted. Unrelated dirty Q2/ReadTrace/PathSynergy
+files preserved. Next: genuine timed68item author review, then reassess/donot
+expand if writing remains insufficient; preserve negative results.
