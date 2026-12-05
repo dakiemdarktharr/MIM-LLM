@@ -44,7 +44,18 @@
     "proprietary_Turnitout_engine_used": false,
     "exact_application_version_for_this_activity": null,
     "model_identifier_still_unrecorded": true,
-    "historical_application_version_not_reverified_today": true
+    "historical_application_version_not_reverified_today": true,
+    "followup_follows_prefix": {
+      "date": "2026-12-05",
+      "AI_proposed_items": 12,
+      "version": 2,
+      "human_review_completed": false,
+      "original_values_preserved": true,
+      "other_prior_fields_changed": false,
+      "source_excerpts_verified": true,
+      "actual_audit_opened_in_Notepad": true,
+      "human_labels_imported": 0
+    }
   },
   "activity_history": [
     {

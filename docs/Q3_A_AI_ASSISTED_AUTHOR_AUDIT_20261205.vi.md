@@ -66,3 +66,25 @@ gate dữ liệu, tài nguyên, test, người đọc độc lập và manuscrip
 Không chạy optimizer, fit tokenizer, cấp runtime, mua CU hoặc compile LaTeX.
 Colab CLI đã được cân nhắc: công việc chỉ dùng artifact local, không cần VM;
 host Windows không có môi trường CLI Linux/macOS tương thích.
+
+## V2 — bổ sung follows_prefix theo yêu cầu cùng ngày
+
+Người dùng yêu cầu đề xuất lại đúng 12 giá trị ngoài miền, rồi mở audit. Bản
+V2 đã đề xuất 0/1 theo từng prompt/continuation, có đoạn trích kiểm khớp nguồn
+và lý do cho từng lựa chọn; không dùng ánh xạ số học từ thang điểm cũ. Liên
+kết yếu được chỉ rõ để tác giả chốt. Chỉ các ô `follows_prefix` ấy thay đổi
+trong bản nháp; 22 ô cùng cột còn lại và mọi trường cũ khác giữ nguyên.
+
+V1 và CSV tác giả không bị sửa. CSV V2 giữ giá trị nguồn ở cột P, lý do AI ở
+Q và cờ đề xuất ở R. Mọi item vẫn pending; không điền thời gian hay xác nhận
+của người đọc. Bản Markdown V2 có bảng 12 lựa chọn và đầy đủ 34 mẫu. Đã mở
+trực tiếp bằng Notepad và kiểm tiêu đề cửa sổ đúng tệp; lệnh mở panel Codex
+trước đó trả queued, không dùng nó làm bằng chứng đã hiển thị.
+
+Thư mục private: `artifacts/q3a-foundation-20261126/ai-author-audit-20261205-v2/`.
+Audit SHA256 `86383ef96c125362e04b0e9198f27b19a2c974b846198c2cc3d1adae0dc76ca0`;
+CSV `303bcaf2a3c456fe12d12b6364ae1bc13342a1716aa32432804bec1ed372802e`;
+receipt `0d13a3a4c77342dbd28bf6d9ed3f2845046ba3eb375d076a00adbb415b566232`.
+Đã đọc lại hashes, kiểm đúng 12 ô đổi, các trích đoạn và giữ rule/source.
+Đây vẫn là đề xuất AI chờ audit từng item, chưa phải kết quả người đọc hoặc
+quyết định feasibility. Không chạy scorer, train, test hoặc LaTeX.

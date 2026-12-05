@@ -788,3 +788,26 @@ Next: genuine per-item author audit, binary-field correction, actual review timi
 and explicit assisted provenance before any valid complete-label scoring/expansion.
 No manuscript-results/submitted/accepted/published milestone established. Other
 dirty Q2/ReadTrace/PathSynergy work preserved; no cross-project authorization.
+
+
+### 2026-12-05 — V2 follows-prefix proposals and actual audit opened
+
+User requested proposals for the12out-of-domain follows_prefix values and opening
+the audit. V2 changes exactly those12draft cells, preserving originals in columnP,
+AI reasonsQ and proposal-flagR;22other prefix cells/allother prior fields unchanged.
+Ten proposed1/two proposed0 are unreviewed AI decisions, not human results or an
+automatic numeric remapping. Each reason has exact source excerpts; weak continuity
+and request-compliance cases explicit. All34pending, no invented elapsed/approval.
+V1/raw authorCSV and frozen rule unchanged. Private model mapping not opened;
+no scorer/train/test/compiler/Colab. Local artifact-only task; no compatible native
+Windows CLI needed, no cloud allocation. Codex panel returnedqueued; opened exact
+V2Markdown via installed Notepad and GetProcess confirmed matching windowtitle.
+First build guard found repeated source values made a global text replacement
+ambiguous; narrowed replacement to exact item section, preserved initial CSV in
+private artifacts and reran saved-file/span/hash/delta checks successfully.
+Audit86383ef96c125362e04b0e9198f27b19a2c974b846198c2cc3d1adae0dc76ca0;
+CSV303bcaf2a3c456fe12d12b6364ae1bc13342a1716aa32432804bec1ed372802e;
+receipt0d13a3a4c77342dbd28bf6d9ed3f2845046ba3eb375d076a00adbb415b566232.
+All private content remains ignored/local; public provenance addendum only.
+Next real per-item author audit/corrections/time/provenance before scoring or
+expansion. No research-results/submitted/accepted/published milestone.

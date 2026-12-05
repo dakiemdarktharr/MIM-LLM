@@ -166,7 +166,10 @@
       "AI_proposed_items": 34,
       "AI_proposals_human_reviewed": 0,
       "AI_proposal_imported_as_human_labels": false,
-      "assisted_author_audit_disclosure": "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md"
+      "assisted_author_audit_disclosure": "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md",
+      "AI_proposed_follows_prefix_items": 12,
+      "AI_author_audit_version": 2,
+      "source_binary_errors_preserved_in_original": true
     },
     {
       "id": "test_registration",
