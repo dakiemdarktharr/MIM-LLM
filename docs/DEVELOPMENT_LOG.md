@@ -746,3 +746,45 @@ Two100M seed0 baselines remain complete (Transformer3681984params, minGRU3682887
 neither MIM); 2/6 planned parents,0/24post runs. Remaining full-study/transfer/
 independent-reader/novelty gates are unresolved. No results-manuscript,
 submitted, accepted or published milestone is inferred. Drive is not the blocker.
+
+
+### 2026-12-05 — AI-assisted author audit requested; human evidence remains pending
+
+Recorded UTC 2026-12-05T15:02:30.104384+00:00. User asked assistant to prepare self_consistent/unclear/
+evidence proposals, then return all34 for author audit. Existing score CSV first
+read blank, then user saved34partial author rows during this turn; later snapshot
+SHA25670e7b828108e7005884bdcf350882caa5066651566a35b3c57997793841c1ded.
+All existing B–F values retained;12follows_prefix values outside0/1 flagged without
+remapping. Original evidence saved separately. Input notUTF8; lossless cp1252 byte
+mapping/roundtrip used for snapshot, no invented restoration of lost Vietnamese.
+Original raw bytes kept privately, source CSV unchanged. Draft UTF8BOM parsed back
+and compared by item/fields. Missing historical elapsed time not invented.
+
+Private audit artifact ai-author-audit-20261205-v1 contains full original prompts/
+continuations,34AI proposals and exact quoted spans, per-item reasons/attention,
+pending status and blank actual-audit-time field. First substring guard caught an
+incorrect quote rendering foritem0022 before any output; inspected actual Unicode
+codepoints and copied exact stored mojibake, never repaired model text or claimed
+U+FFFD in the source. Span and payload checks then passed. Three pronoun-shift
+proposals explicitly depend on same-character reading and require human audit;
+fantasy events, unclear referents and topic drift not automatically contradictions.
+AI proposals can anchor the author and are not independent/unassisted labels.
+All34pending,0complete valid humanrecords, no backbone mapping opened or pass/fail.
+Old scorer deliberately cannot accept augmented CSV schema as final human input.
+Client date5Dec used; no Colab/VM/CU/optimizer/test/tokenizer/LaTeX. Official CLI
+assessed: local-artifact-only task; nativeWindows unsupported/noWSL installation.
+Loaded Agency research evidence workflow and editorial guidance; no subagents or
+proprietary engine. No connected Excel document session found; live workbook not
+edited. Codex panel open requests queued; real local artifacts supplied by links.
+
+Audit CSV SHA256db571857e777d6605548408934000c144e1e6da8253f38e868cad1fcae1de258;
+readable audit55590ed8d4ed0087d879ea9826e8965e6dc915ddf3d9748ee75863e17f6cfd4d;
+receipt64118f0e96fc194acf7cf5e99a951964684ce7866319602a492abbd31ef312ea.
+Packet030f580e9f250392f204b3d1c6875200ba062d0774c8b7fae1ee4e8cf54c04a3
+and rule590471e3dc722b083e95473c6b3648b18aab7abf0c5746ad1e5d6358d4da7910
+unchanged. Public workflow doc Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md
+contains provenance and aggregate validity only; raw outputs/ratings remain ignored.
+Next: genuine per-item author audit, binary-field correction, actual review timing
+and explicit assisted provenance before any valid complete-label scoring/expansion.
+No manuscript-results/submitted/accepted/published milestone established. Other
+dirty Q2/ReadTrace/PathSynergy work preserved; no cross-project authorization.

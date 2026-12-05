@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-12-05",
   "study": "Q3-A",
-  "goal_status": "waiting_for_genuine_author_ratings_no_drive_blocker",
+  "goal_status": "saved_partial_author_ratings_and_AI_proposals_waiting_genuine_item_audit",
   "plan_id": "c18fcecd62ada83af8de97752496dac7b89837197206b5d7398bd81f4b4eca41",
   "training_bundle_sha256": "b1c97087a3415fc4c1b65dc4fa5a8496917ded649087add55d40352bec55e5d9",
   "manual_handoff": {
@@ -143,7 +143,7 @@
     },
     {
       "id": "writing_feasibility",
-      "status": "real34_subword_generations_complete_blank_packet_human_decision_pending",
+      "status": "partial_author_scores_saved_AI_proposals_unreviewed_not_a_gate_pass",
       "must_precede_full_matrix": true,
       "manifest_receipt": "configs/q3a/foundation_writing_review_fp64_receipt.json",
       "prospective_rule": "configs/q3a/foundation_writing_rule.json",
@@ -157,8 +157,16 @@
       "packet_presentation_version": 2,
       "evidence": [
         "configs/q3a/foundation_invocation13_results.json",
-        "docs/Q3_A_WRITING_DECISION_20261127.vi.md"
-      ]
+        "docs/Q3_A_WRITING_DECISION_20261127.vi.md",
+        "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md"
+      ],
+      "actual_human_labels_field_scope": "complete valid records, not the count of partially populated author rows",
+      "saved_partial_author_input_rows": 34,
+      "saved_author_input_binary_fields_outside_domain": 12,
+      "AI_proposed_items": 34,
+      "AI_proposals_human_reviewed": 0,
+      "AI_proposal_imported_as_human_labels": false,
+      "assisted_author_audit_disclosure": "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md"
     },
     {
       "id": "test_registration",
@@ -542,15 +550,18 @@
     "resolution": "User completed consent; real Drive mount/probe, source bundle, two warmups and post-deallocation authenticated cloud archive readback verified."
   },
   "blocked_audit": {
-    "state": "genuine_author_ratings_pending_after_read_only_preparation",
+    "state": "saved_partial_author_inputs_and_AI_proposals_require_genuine_item_audit",
     "manual_access_blocker_resolved": true,
     "human_rating_request_sent": true,
     "real_human_labels": 0,
-    "blank_CSV_sha256": "d93d4a0e78da03c836d0c5fcaac118e1a1c01e63c25ef8584fcbd75a4c25edc5",
     "same_human_dependency_present_at_least_three_goal_turns": true,
     "current_independent_preparation_completed": true,
     "next_scientific_decision_requires_genuine_ratings": true,
     "objective_complete": false,
-    "no_repeated_Drive_permission_request": true
+    "no_repeated_Drive_permission_request": true,
+    "saved_partial_author_input_rows": 34,
+    "AI_proposals_reviewed": 0,
+    "historical_blank_CSV_sha256": "d93d4a0e78da03c836d0c5fcaac118e1a1c01e63c25ef8584fcbd75a4c25edc5",
+    "current_partial_author_CSV_sha256": "70e7b828108e7005884bdcf350882caa5066651566a35b3c57997793841c1ded"
   }
 }

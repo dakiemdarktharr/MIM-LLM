@@ -24,24 +24,27 @@
   "human_annotation_consent_or_ethics_determination": null,
   "journal_policy": "https://lib.jucs.org/about#AuthorGuidelines",
   "application_version_source": "Get-AppxPackage -Name *Codex*: OpenAI.Codex 26.1120.6357.0",
-  "updated": "2026-11-27",
+  "updated": "2026-12-05",
   "recent_activity": {
-    "date": "2026-11-27",
+    "date": "2026-12-05",
     "uses": [
-      "training-only support audit and finite mathematical development cases",
-      "real component probe encoding without model inference or optimization",
-      "Drive account/profile and scoped raw-byte write/readback verification",
-      "persistent authorization-reuse instructions and methods/support disclosure"
+      "user-requested AI proposals for self_consistent, unclear and evidence on 34 fixed blinded samples",
+      "per-item exact source-excerpt verification and explicitly unreviewed audit material",
+      "preservation of partial author input, CSV byte/encoding checks and invalid binary-value audit"
     ],
-    "audit_evidence": [
-      "configs/q3a/rule_support_audit_20261127.json",
-      "configs/q3a/drive_connection_check_20261127.json"
-    ],
+    "audit_evidence": "docs/Q3_A_AI_ASSISTED_AUTHOR_AUDIT_20261205.vi.md",
+    "AI_annotation_proposals": 34,
     "human_labels_created": 0,
+    "human_review_completed": false,
+    "AI_proposals_imported_as_human_labels": false,
     "primary_results_created": false,
-    "proprietary_Turnitout_engine_used": false,
+    "independent_validation_claimed": false,
     "compilation_performed": false,
-    "model_identifier_still_unrecorded": true
+    "optimizer_updates": 0,
+    "proprietary_Turnitout_engine_used": false,
+    "exact_application_version_for_this_activity": null,
+    "model_identifier_still_unrecorded": true,
+    "historical_application_version_not_reverified_today": true
   },
   "activity_history": [
     {
@@ -70,6 +73,24 @@
       "proprietary_Turnitout_engine_used": false,
       "compilation_performed": false,
       "upstream_software_imported_or_executed": false,
+      "model_identifier_still_unrecorded": true
+    },
+    {
+      "date": "2026-11-27",
+      "uses": [
+        "training-only support audit and finite mathematical development cases",
+        "real component probe encoding without model inference or optimization",
+        "Drive account/profile and scoped raw-byte write/readback verification",
+        "persistent authorization-reuse instructions and methods/support disclosure"
+      ],
+      "audit_evidence": [
+        "configs/q3a/rule_support_audit_20261127.json",
+        "configs/q3a/drive_connection_check_20261127.json"
+      ],
+      "human_labels_created": 0,
+      "primary_results_created": false,
+      "proprietary_Turnitout_engine_used": false,
+      "compilation_performed": false,
       "model_identifier_still_unrecorded": true
     }
   ],
